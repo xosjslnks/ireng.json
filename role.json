@@ -1073,6 +1073,12 @@
       "name": "zarr989",
       "username": "zarr9899",
       "chatId": -1003596848958
+    },
+    {
+      "id": 8018027922,
+      "name": "PutraPrst",
+      "username": "zendeveloperr",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1228,7 +1234,8 @@
       9061384069,
       8920023016,
       7478169019,
-      8634631368
+      8634631368,
+      8018027922
     ],
     "-1003320005121": [
       6821406318
@@ -11460,7 +11467,7 @@
       {
         "id": "lg-mx1a7o3w-4c9aa2",
         "targetUsername": "zendeveloperr",
-        "targetUserId": null,
+        "targetUserId": 8018027922,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+a4vE1UPh4gQzN2Y1",
@@ -11472,7 +11479,9 @@
           "role": "owner"
         },
         "createdAt": "2026-11-29T03:30:47.737Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-11-29T03:31:40.502Z",
+        "joinedByName": "PutraPrst"
       }
     ],
     "history": [
