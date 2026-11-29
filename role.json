@@ -2569,7 +2569,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1795937900688-2427addc",
+      "nomor": "6289689586767",
+      "requestedBy": {
+        "id": 8634631368,
+        "name": "zarr989",
+        "username": "zarr9899"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-11-29T07:38:20.689Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
