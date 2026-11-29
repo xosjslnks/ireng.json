@@ -1067,6 +1067,12 @@
       "name": "• —𝑵̲̅𝑶𝑿 𝑫𝒓𝒆𝒏𝒙 影",
       "username": "Cumanrenzx",
       "chatId": -1003596848958
+    },
+    {
+      "id": 8634631368,
+      "name": "zarr989",
+      "username": "zarr9899",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1221,7 +1227,8 @@
       8621873962,
       9061384069,
       8920023016,
-      7478169019
+      7478169019,
+      8634631368
     ],
     "-1003320005121": [
       6821406318
@@ -11453,7 +11460,7 @@
       {
         "id": "lg-mx14a686-de0cda",
         "targetUsername": "zarr9899",
-        "targetUserId": null,
+        "targetUserId": 8634631368,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+pU3f0DM9SPFiZGJl",
@@ -11471,7 +11478,9 @@
         },
         "createdAt": "2026-11-29T00:44:46.922Z",
         "approvedAt": "2026-11-29T00:46:07.970Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-11-29T00:49:00.929Z",
+        "joinedByName": "zarr989"
       }
     ],
     "history": [
