@@ -2562,7 +2562,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1795916965771-00e77590",
+      "nomor": "6289689586767",
+      "requestedBy": {
+        "id": 8634631368,
+        "name": "zarr989",
+        "username": "zarr9899"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-11-29T01:49:25.771Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
@@ -11456,33 +11468,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mx14a686-de0cda",
-        "targetUsername": "zarr9899",
-        "targetUserId": 8634631368,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+pU3f0DM9SPFiZGJl",
-        "messageId": 73353,
-        "createdBy": {
-          "id": 8920023016,
-          "name": "VANZ",
-          "username": "vanzzaja10",
-          "role": "reseller"
-        },
-        "approvedBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀¹⁰",
-          "username": "xobedevelopment2"
-        },
-        "createdAt": "2026-11-29T00:44:46.922Z",
-        "approvedAt": "2026-11-29T00:46:07.970Z",
-        "consumed": true,
-        "consumedAt": "2026-11-29T00:49:00.929Z",
-        "joinedByName": "zarr989"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
