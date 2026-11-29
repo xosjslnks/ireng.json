@@ -908,7 +908,7 @@
     },
     {
       "id": 8855092914,
-      "name": "Kink",
+      "name": "Tasyaa",
       "username": "Kinklix",
       "chatId": -1003596848958
     },
@@ -11463,27 +11463,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mx1a7o3w-4c9aa2",
-        "targetUsername": "zendeveloperr",
-        "targetUserId": 8018027922,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+a4vE1UPh4gQzN2Y1",
-        "messageId": 73412,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀¹⁰",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-11-29T03:30:47.737Z",
-        "consumed": true,
-        "consumedAt": "2026-11-29T03:31:40.502Z",
-        "joinedByName": "PutraPrst"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
