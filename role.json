@@ -1079,6 +1079,12 @@
       "name": "Zenn",
       "username": "zendeveloperr",
       "chatId": -1003596848958
+    },
+    {
+      "id": 6741124738,
+      "name": "STOK ID 6 TAG SCAM",
+      "username": "Sukma001",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1235,7 +1241,8 @@
       8920023016,
       7478169019,
       8634631368,
-      8018027922
+      8018027922,
+      6741124738
     ],
     "-1003320005121": [
       6821406318
@@ -11467,7 +11474,7 @@
       {
         "id": "lg-mx3bcicc-2de7f8",
         "targetUsername": "sukma001",
-        "targetUserId": null,
+        "targetUserId": 6741124738,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+mMP_-u51-mdkMjA1",
@@ -11479,7 +11486,9 @@
           "role": "owner"
         },
         "createdAt": "2026-11-30T13:38:05.549Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-11-30T13:39:16.984Z",
+        "joinedByName": "STOK ID 6 TAG SCAM"
       }
     ],
     "history": [
