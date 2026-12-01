@@ -2577,7 +2577,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1796119468899-4b082387",
+      "nomor": "6285641514095",
+      "requestedBy": {
+        "id": 8784200056,
+        "name": "𝑶𝟐𝑯 𝗣𝗥𝗔𝗕𝗢𝗪𝗢 𝗦𝗨𝗕𝗜𝗔𝗡𝗧𝗢",
+        "username": "Dongo_452"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-01T10:04:28.899Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
