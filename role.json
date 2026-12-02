@@ -2588,6 +2588,17 @@
       },
       "chatId": -1003596848958,
       "requestedAt": "2026-12-02T15:08:00.393Z"
+    },
+    {
+      "id": "1796224099109-e2b3ec18",
+      "nomor": "6285194126189",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "LastTimeStore22"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-02T15:08:19.109Z"
     }
   ],
   "numberLimits": {
