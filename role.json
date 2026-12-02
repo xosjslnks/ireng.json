@@ -2599,6 +2599,17 @@
       },
       "chatId": -1003596848958,
       "requestedAt": "2026-12-02T15:08:19.109Z"
+    },
+    {
+      "id": "1796227327410-1759c237",
+      "nomor": "6288316495355",
+      "requestedBy": {
+        "id": 8977591619,
+        "name": "Dapz",
+        "username": "dapzngeri"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-02T16:02:07.410Z"
     }
   ],
   "numberLimits": {
