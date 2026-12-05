@@ -2577,19 +2577,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1796433091661-b426f80f",
-      "nomor": "883903955",
-      "requestedBy": {
-        "id": 8977591619,
-        "name": "Dapz",
-        "username": "dapzngeri"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-05T01:11:31.661Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
