@@ -2578,7 +2578,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1796438322648-8a5aea7f",
+      "nomor": "6285143738499",
+      "requestedBy": {
+        "id": 6667378919,
+        "name": "ahmd",
+        "username": "mdttkau"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-05T02:38:42.648Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
@@ -11472,27 +11484,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mx9rs860-3216ee",
-        "targetUsername": "mdttkau",
-        "targetUserId": 6667378919,
-        "targetName": "KingMat",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+dUiPGInGrP1jY2Vl",
-        "messageId": 74470,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-05T02:04:49.740Z",
-        "consumed": true,
-        "consumedAt": "2026-12-05T02:10:40.558Z",
-        "joinedByName": "ahmd"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
