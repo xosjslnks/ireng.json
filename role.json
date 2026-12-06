@@ -42,7 +42,8 @@
     7358111125,
     6741124738,
     8927284843,
-    6667378919
+    6667378919,
+    609517172
   ],
   "users": [
     {
@@ -11493,27 +11494,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mxb3qeal-6575e7",
-        "targetUsername": "kayy_bloxs",
-        "targetUserId": 7952512091,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+CsCwHyZfI6E0Mzg1",
-        "messageId": 74678,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-06T00:27:05.943Z",
-        "consumed": true,
-        "consumedAt": "2026-12-06T00:37:27.168Z",
-        "joinedByName": "Kayy"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
