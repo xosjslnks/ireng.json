@@ -11474,7 +11474,25 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [],
+    "active": [
+      {
+        "id": "lg-mxb3qeal-6575e7",
+        "targetUsername": "kayy_bloxs",
+        "targetUserId": null,
+        "targetName": "-",
+        "chatId": -1003596848958,
+        "inviteLink": "https://t.me/+CsCwHyZfI6E0Mzg1",
+        "messageId": 74678,
+        "createdBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2",
+          "role": "owner"
+        },
+        "createdAt": "2026-12-06T00:27:05.943Z",
+        "consumed": false
+      }
+    ],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
