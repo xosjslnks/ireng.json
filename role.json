@@ -11482,31 +11482,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mxbekzmg-042e2a",
-        "targetUsername": "kafzysajahh",
-        "targetUserId": null,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+acVovmvxsiVjZWE1",
-        "messageId": 74796,
-        "createdBy": {
-          "id": 8788855625,
-          "name": "NOKOS",
-          "username": "MakloSukaYangaAmpos",
-          "role": "partner"
-        },
-        "approvedBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2"
-        },
-        "createdAt": "2026-12-06T05:30:49.528Z",
-        "approvedAt": "2026-12-06T05:31:45.676Z",
-        "consumed": false
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
@@ -11874,6 +11850,20 @@
         "status": "expired",
         "expiredAt": "2026-11-27T21:56:27.078Z",
         "createdAt": "2026-11-27T18:37:46.199Z"
+      },
+      {
+        "id": "lg-mxbekzmg-042e2a",
+        "targetUsername": "kafzysajahh",
+        "targetUserId": null,
+        "requestedBy": {
+          "id": 8788855625,
+          "name": "NOKOS",
+          "username": "MakloSukaYangaAmpos",
+          "role": "partner"
+        },
+        "status": "expired",
+        "expiredAt": "2026-12-06T05:42:01.666Z",
+        "createdAt": "2026-12-06T05:30:49.528Z"
       }
     ],
     "expireMinutes": 10,
