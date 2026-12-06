@@ -1088,6 +1088,12 @@
       "name": "Pemuda",
       "username": "AMARTA_PRAMZ",
       "chatId": -1003596848958
+    },
+    {
+      "id": 7952512091,
+      "name": "Kayy",
+      "username": "Kayy_Bloxs",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1246,7 +1252,8 @@
       8634631368,
       8018027922,
       6741124738,
-      6667378919
+      6667378919,
+      7952512091
     ],
     "-1003320005121": [
       6821406318
@@ -11478,7 +11485,7 @@
       {
         "id": "lg-mxb3qeal-6575e7",
         "targetUsername": "kayy_bloxs",
-        "targetUserId": null,
+        "targetUserId": 7952512091,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+CsCwHyZfI6E0Mzg1",
@@ -11490,7 +11497,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-06T00:27:05.943Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-06T00:37:27.168Z",
+        "joinedByName": "Kayy"
       }
     ],
     "history": [
