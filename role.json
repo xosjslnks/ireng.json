@@ -2588,7 +2588,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1796647439427-4c84e59a",
+      "nomor": "883196265",
+      "requestedBy": {
+        "id": 7209132612,
+        "name": "how",
+        "username": "how11z"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-07T12:43:59.428Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
