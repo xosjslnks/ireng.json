@@ -2588,7 +2588,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1796886707837-bee56c46",
+      "nomor": "6283190073778",
+      "requestedBy": {
+        "id": 7952512091,
+        "name": "Kayy",
+        "username": "Kayy_Bloxs"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-10T07:11:47.838Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
