@@ -11490,34 +11490,32 @@
     }
   },
   "linkgb": {
-    "pending": [
+    "pending": [],
+    "active": [
       {
         "id": "lg-mxmvmn6j-51baf8",
         "targetUsername": "whoviczz",
         "targetUserId": null,
         "targetName": "-",
-        "cancelled": false,
-        "proofDeadline": "2026-12-14T06:18:27.639Z",
-        "requestedBy": {
+        "chatId": -1003596848958,
+        "inviteLink": "https://t.me/+Xss1adxlYbxmMmQ9",
+        "messageId": 75565,
+        "createdBy": {
           "id": 7906329645,
           "name": "TICO",
           "username": "iwaklelemateng",
           "role": "reseller"
         },
-        "chatId": -1003596848958,
-        "promptMessageId": null,
-        "proofMessageId": 75523,
-        "reviewChatId": -5591850551,
-        "reviewMessageId": 1526,
-        "status": "pending",
-        "inviteLink": null,
-        "inviteMessageId": null,
+        "approvedBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2"
+        },
         "createdAt": "2026-12-14T06:13:28.195Z",
-        "approvedBy": null,
-        "approvedAt": null
+        "approvedAt": "2026-12-14T14:29:57.434Z",
+        "consumed": false
       }
     ],
-    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
