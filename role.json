@@ -464,7 +464,7 @@
     {
       "id": 7906329645,
       "name": "TICO",
-      "username": "-",
+      "username": "iwaklelemateng",
       "chatId": -1003596848958
     },
     {
@@ -11490,7 +11490,33 @@
     }
   },
   "linkgb": {
-    "pending": [],
+    "pending": [
+      {
+        "id": "lg-mxmvmn6j-51baf8",
+        "targetUsername": "whoviczz",
+        "targetUserId": null,
+        "targetName": "-",
+        "cancelled": false,
+        "proofDeadline": "2026-12-14T06:18:27.639Z",
+        "requestedBy": {
+          "id": 7906329645,
+          "name": "TICO",
+          "username": "iwaklelemateng",
+          "role": "reseller"
+        },
+        "chatId": -1003596848958,
+        "promptMessageId": null,
+        "proofMessageId": null,
+        "reviewChatId": null,
+        "reviewMessageId": null,
+        "status": "pending",
+        "inviteLink": null,
+        "inviteMessageId": null,
+        "createdAt": "2026-12-14T06:13:28.195Z",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    ],
     "active": [],
     "history": [
       {
