@@ -1102,6 +1102,12 @@
       "name": "ㅤㅤ𝗛𝗮𝗺𝘇𝘅 - 𝟱 𝟱 𝟱 #𝙛𝙪𝙘𝙠",
       "username": "Top1Kartel",
       "chatId": -1003596848958
+    },
+    {
+      "id": 8894938492,
+      "name": "viczz",
+      "username": "whoviczz",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1262,7 +1268,8 @@
       6741124738,
       6667378919,
       7952512091,
-      758213601
+      758213601,
+      8894938492
     ],
     "-1003320005121": [
       6821406318
@@ -11495,7 +11502,7 @@
       {
         "id": "lg-mxmvmn6j-51baf8",
         "targetUsername": "whoviczz",
-        "targetUserId": null,
+        "targetUserId": 8894938492,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+Xss1adxlYbxmMmQ9",
@@ -11513,7 +11520,9 @@
         },
         "createdAt": "2026-12-14T06:13:28.195Z",
         "approvedAt": "2026-12-14T14:29:57.434Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-14T14:31:43.522Z",
+        "joinedByName": "viczz"
       }
     ],
     "history": [
