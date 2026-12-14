@@ -2595,19 +2595,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1797211308159-cc5edc58",
-      "nomor": "62883465287",
-      "requestedBy": {
-        "id": 758213601,
-        "name": "ㅤㅤ𝗛𝗮𝗺𝘇𝘅 - 𝟱 𝟱 𝟱 #𝙛𝙪𝙘𝙠",
-        "username": "Top1Kartel"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-14T01:21:48.160Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
