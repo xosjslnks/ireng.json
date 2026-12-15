@@ -2604,19 +2604,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1797296115262-fc5fa05b",
-      "nomor": "6283161959648",
-      "requestedBy": {
-        "id": 8942014434,
-        "name": "tazzxx",
-        "username": "-"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-15T00:55:15.265Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
