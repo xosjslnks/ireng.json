@@ -2604,19 +2604,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1797492744145-00c3912e",
-      "nomor": "6283830290953",
-      "requestedBy": {
-        "id": 8810880838,
-        "name": "DERNIER OTP 马里赫",
-        "username": "highless123"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-17T07:32:24.149Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
