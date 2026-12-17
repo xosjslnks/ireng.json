@@ -2604,7 +2604,151 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797523670680-3954993e",
+      "nomor": "6283865587133",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-8961eab1",
+      "nomor": "6283167054817",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-1dc02ac4",
+      "nomor": "6283192150602",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-a87e7322",
+      "nomor": "6283840408076",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-ff98dccd",
+      "nomor": "6283896079350",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-ff7cf3aa",
+      "nomor": "6285122513461",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-d2195642",
+      "nomor": "6285122517405",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-3fa12483",
+      "nomor": "6285119278213",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-70adc88c",
+      "nomor": "6283897035214",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-4e4a0d01",
+      "nomor": "6283171371603",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-6e471c78",
+      "nomor": "6283167050863",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-39843f0b",
+      "nomor": "6285119277719",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    },
+    {
+      "id": "1797523670681-64bfd725",
+      "nomor": "6283185805706",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-17T16:07:50.681Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
