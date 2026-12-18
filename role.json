@@ -2611,41 +2611,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1797612340440-7f1c14e5",
-      "nomor": "628839228025",
-      "requestedBy": {
-        "id": 8810880838,
-        "name": "DERNIER OTP 马里赫",
-        "username": "highless123"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-18T16:45:40.440Z"
-    },
-    {
-      "id": "1797612340442-4aabdd06",
-      "nomor": "6285124166674",
-      "requestedBy": {
-        "id": 8810880838,
-        "name": "DERNIER OTP 马里赫",
-        "username": "highless123"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-18T16:45:40.442Z"
-    },
-    {
-      "id": "1797612889324-a93d8719",
-      "nomor": "6285122528391",
-      "requestedBy": {
-        "id": 8810880838,
-        "name": "DERNIER OTP 马里赫",
-        "username": "highless123"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-18T16:54:49.324Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
