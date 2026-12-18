@@ -11498,7 +11498,25 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [],
+    "active": [
+      {
+        "id": "lg-mxskij20-e258c8",
+        "targetUsername": "zlissnewera",
+        "targetUserId": null,
+        "targetName": "-",
+        "chatId": -1003596848958,
+        "inviteLink": "https://t.me/+e4MWsu244BRhNTI1",
+        "messageId": 75860,
+        "createdBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2",
+          "role": "owner"
+        },
+        "createdAt": "2026-12-18T05:48:57.316Z",
+        "consumed": false
+      }
+    ],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
