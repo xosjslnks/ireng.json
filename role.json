@@ -2611,7 +2611,107 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797603633867-801216a4",
+      "nomor": "6285124107026",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.868Z"
+    },
+    {
+      "id": "1797603633869-47ff28e2",
+      "nomor": "6285138471616",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-7baf5a33",
+      "nomor": "6285122513461",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-b40564b4",
+      "nomor": "6285155258391",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-4e49785c",
+      "nomor": "966579306484",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-72e0af57",
+      "nomor": "25377228058",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-d4259473",
+      "nomor": "50368594612",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-e99dd92a",
+      "nomor": "972599612877",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    },
+    {
+      "id": "1797603633869-2860164e",
+      "nomor": "6285138484852",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-18T14:20:33.869Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
