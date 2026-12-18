@@ -1108,6 +1108,12 @@
       "name": "viczz",
       "username": "whoviczz",
       "chatId": -1003596848958
+    },
+    {
+      "id": 1958904216,
+      "name": "ঔৣ✞Z£i$$ N€₩✞ঔৣ",
+      "username": "ZlissNewEra",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1269,7 +1275,8 @@
       6667378919,
       7952512091,
       758213601,
-      8894938492
+      8894938492,
+      1958904216
     ],
     "-1003320005121": [
       6821406318
@@ -11502,7 +11509,7 @@
       {
         "id": "lg-mxskij20-e258c8",
         "targetUsername": "zlissnewera",
-        "targetUserId": null,
+        "targetUserId": 1958904216,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+e4MWsu244BRhNTI1",
@@ -11514,7 +11521,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-18T05:48:57.316Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-18T05:49:51.357Z",
+        "joinedByName": "ঔৣ✞Z£i$$ N€₩✞ঔৣ"
       }
     ],
     "history": [
