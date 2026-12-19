@@ -2611,7 +2611,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797662249284-e6c753ff",
+      "nomor": "6288330358867",
+      "requestedBy": {
+        "id": 1958904216,
+        "name": "ঔৣ✞Z£i$$ N€₩✞ঔৣ",
+        "username": "ZlissNewEra"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-19T06:37:29.285Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
