@@ -2611,7 +2611,41 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797665479826-266876ad",
+      "nomor": "6283854710219",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-19T07:31:19.827Z"
+    },
+    {
+      "id": "1797665479827-ce2bd3f6",
+      "nomor": "6285882305544",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-19T07:31:19.827Z"
+    },
+    {
+      "id": "1797665479827-8bb1d686",
+      "nomor": "6281511670228",
+      "requestedBy": {
+        "id": 8810880838,
+        "name": "DERNIER OTP 马里赫",
+        "username": "highless123"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-19T07:31:19.828Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
