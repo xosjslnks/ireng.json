@@ -1116,6 +1116,12 @@
       "name": "ঔৣ✞Z£i$$ N€₩✞ঔৣ",
       "username": "ZlissNewEra",
       "chatId": -1003596848958
+    },
+    {
+      "id": 8556905231,
+      "name": "メ⏤͟͟͞͞𝙅𝙐𝙐4𝙔𝙊𝙐 𝐘Ξ𝐒",
+      "username": "Juu4youu",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1278,7 +1284,8 @@
       7952512091,
       758213601,
       8894938492,
-      1958904216
+      1958904216,
+      8556905231
     ],
     "-1003320005121": [
       6821406318
@@ -11511,7 +11518,7 @@
       {
         "id": "lg-mxw1fykn-bf415c",
         "targetUsername": "juu4youu",
-        "targetUserId": null,
+        "targetUserId": 8556905231,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+f0BabX-5x28zMDY1",
@@ -11523,7 +11530,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-20T16:06:09.557Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-20T16:06:40.472Z",
+        "joinedByName": "メ⏤͟͟͞͞𝙅𝙐𝙐4𝙔𝙊𝙐 𝐘Ξ𝐒"
       }
     ],
     "history": [
