@@ -46,7 +46,8 @@
     609517172,
     758213601,
     8810880838,
-    7952512091
+    7952512091,
+    8556905231
   ],
   "users": [
     {
@@ -11514,27 +11515,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-mxw1fykn-bf415c",
-        "targetUsername": "juu4youu",
-        "targetUserId": 8556905231,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+f0BabX-5x28zMDY1",
-        "messageId": 76199,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-20T16:06:09.557Z",
-        "consumed": true,
-        "consumedAt": "2026-12-20T16:06:40.472Z",
-        "joinedByName": "メ⏤͟͟͞͞𝙅𝙐𝙐4𝙔𝙊𝙐 𝐘Ξ𝐒"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
