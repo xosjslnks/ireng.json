@@ -2621,7 +2621,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797820705589-f8dbca72",
+      "nomor": "6282311846130",
+      "requestedBy": {
+        "id": 6582561645,
+        "name": "a",
+        "username": "dabull124"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-21T02:38:25.589Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
