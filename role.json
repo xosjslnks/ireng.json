@@ -2621,7 +2621,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1797953673085-eb2bf754",
+      "nomor": "6285166340941",
+      "requestedBy": {
+        "id": 7478169019,
+        "name": "• —𝑵̲̅𝑶𝑿 𝑫𝒓𝒆𝒏𝒙 影",
+        "username": "Cumanrenzx"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-22T15:34:33.085Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
