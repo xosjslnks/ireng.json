@@ -2621,19 +2621,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1798034752428-8acbb8dd",
-      "nomor": "6283849426165",
-      "requestedBy": {
-        "id": 6582561645,
-        "name": "a",
-        "username": "ryafjr0"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-23T14:05:52.429Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
