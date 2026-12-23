@@ -2621,19 +2621,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1797991302737-ab52768c",
-      "nomor": "6283899733451",
-      "requestedBy": {
-        "id": 7975136339,
-        "name": "𝕯𝖆𝖕𝖆",
-        "username": "Iyaadapaa"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-23T02:01:42.738Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
