@@ -11515,7 +11515,25 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [],
+    "active": [
+      {
+        "id": "lg-my1ezgx6-7593da",
+        "targetUsername": "username",
+        "targetUserId": null,
+        "targetName": "-",
+        "chatId": -1003596848958,
+        "inviteLink": "https://t.me/+sfbkRcUpEiNmOTI1",
+        "messageId": 77242,
+        "createdBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2",
+          "role": "owner"
+        },
+        "createdAt": "2026-12-24T10:24:05.591Z",
+        "consumed": false
+      }
+    ],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
