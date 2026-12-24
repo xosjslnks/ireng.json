@@ -11515,25 +11515,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-my1ezgx6-7593da",
-        "targetUsername": "username",
-        "targetUserId": null,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+sfbkRcUpEiNmOTI1",
-        "messageId": 77242,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-24T10:24:05.591Z",
-        "consumed": false
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
@@ -11915,6 +11897,20 @@
         "status": "expired",
         "expiredAt": "2026-12-06T05:42:01.666Z",
         "createdAt": "2026-12-06T05:30:49.528Z"
+      },
+      {
+        "id": "lg-my1ezgx6-7593da",
+        "targetUsername": "username",
+        "targetUserId": null,
+        "requestedBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2",
+          "role": "owner"
+        },
+        "status": "expired",
+        "expiredAt": "2026-12-24T10:34:37.918Z",
+        "createdAt": "2026-12-24T10:24:05.591Z"
       }
     ],
     "expireMinutes": 10,
