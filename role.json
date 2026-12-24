@@ -11531,7 +11531,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-24T14:31:56.975Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-24T14:32:58.174Z",
+        "joinedByName": "Support Group -IB users from Telegram group account"
       }
     ],
     "history": [
