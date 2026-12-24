@@ -11515,7 +11515,25 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [],
+    "active": [
+      {
+        "id": "lg-my1nu7qs-815bf8",
+        "targetUsername": "official_support_grupib753",
+        "targetUserId": 8810880838,
+        "targetName": "Support Group -IB users from Telegram group account",
+        "chatId": -1003596848958,
+        "inviteLink": "https://t.me/+6esH8UjGJVIzYWRl",
+        "messageId": 77442,
+        "createdBy": {
+          "id": 8492332284,
+          "name": "𝙭𝙊𝙗𝙀 hmph..",
+          "username": "xobedevelopment2",
+          "role": "owner"
+        },
+        "createdAt": "2026-12-24T14:31:56.975Z",
+        "consumed": false
+      }
+    ],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
