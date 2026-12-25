@@ -1123,6 +1123,12 @@
       "name": "メ⏤͟͟͞͞𝙅𝙐𝙐4𝙔𝙊𝙐 𝐘Ξ𝐒",
       "username": "Juu4youu",
       "chatId": -1003596848958
+    },
+    {
+      "id": 8818681165,
+      "name": "𝔻𝕖𝕣𝕟𝕚è𝕣𝕖 𝔽𝕠𝕚𝕤 马里赫",
+      "username": "Toko_test",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1286,7 +1292,8 @@
       758213601,
       8894938492,
       1958904216,
-      8556905231
+      8556905231,
+      8818681165
     ],
     "-1003320005121": [
       6821406318
@@ -11519,7 +11526,7 @@
       {
         "id": "lg-my2l5pcf-57b022",
         "targetUsername": "toko_test",
-        "targetUserId": null,
+        "targetUserId": 8818681165,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+laqzxUJ2CxkyYmNl",
@@ -11531,7 +11538,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-25T06:04:40.354Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-25T06:05:18.813Z",
+        "joinedByName": "𝔻𝕖𝕣𝕟𝕚è𝕣𝕖 𝔽𝕠𝕚𝕤 马里赫"
       }
     ],
     "history": [
