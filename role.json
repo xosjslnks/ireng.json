@@ -47,7 +47,8 @@
     758213601,
     8810880838,
     7952512091,
-    8556905231
+    8556905231,
+    8818681165
   ],
   "users": [
     {
@@ -11522,27 +11523,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-my2l5pcf-57b022",
-        "targetUsername": "toko_test",
-        "targetUserId": 8818681165,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+laqzxUJ2CxkyYmNl",
-        "messageId": 77602,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-25T06:04:40.354Z",
-        "consumed": true,
-        "consumedAt": "2026-12-25T06:05:18.813Z",
-        "joinedByName": "𝔻𝕖𝕣𝕟𝕚è𝕣𝕖 𝔽𝕠𝕚𝕤 马里赫"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
