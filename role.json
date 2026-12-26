@@ -2629,19 +2629,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1798259217668-3eb139d5",
-      "nomor": "6282130068603",
-      "requestedBy": {
-        "id": 8216521037,
-        "name": "Ken",
-        "username": "Kenkai19"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-26T04:26:57.669Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
