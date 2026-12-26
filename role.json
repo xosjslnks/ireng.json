@@ -2629,19 +2629,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1798294312735-bc6c7ac9",
-      "nomor": "628811012258",
-      "requestedBy": {
-        "id": 7885282711,
-        "name": "sidd",
-        "username": "whatbr"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-26T14:11:52.735Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
