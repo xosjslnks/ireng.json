@@ -2642,7 +2642,19 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [],
+  "pendingNumbers": [
+    {
+      "id": "1798444919417-edf2d7af",
+      "nomor": "62883106832",
+      "requestedBy": {
+        "id": 1634051838,
+        "name": "¶",
+        "username": "dlvtrr"
+      },
+      "chatId": -1003596848958,
+      "requestedAt": "2026-12-28T08:01:59.417Z"
+    }
+  ],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
@@ -11536,27 +11548,7 @@
   },
   "linkgb": {
     "pending": [],
-    "active": [
-      {
-        "id": "lg-my6zgwv0-6e7dd7",
-        "targetUsername": "dlvtrr",
-        "targetUserId": 1634051838,
-        "targetName": "-",
-        "chatId": -1003596848958,
-        "inviteLink": "https://t.me/+z5a55M9PWZ5mYzY1",
-        "messageId": 78337,
-        "createdBy": {
-          "id": 8492332284,
-          "name": "𝙭𝙊𝙗𝙀 hmph..",
-          "username": "xobedevelopment2",
-          "role": "owner"
-        },
-        "createdAt": "2026-12-28T07:56:22.599Z",
-        "consumed": true,
-        "consumedAt": "2026-12-28T07:57:15.774Z",
-        "joinedByName": "¶"
-      }
-    ],
+    "active": [],
     "history": [
       {
         "id": "lg-msjypbub-c6fc58",
