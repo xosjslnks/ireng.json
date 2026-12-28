@@ -1136,6 +1136,12 @@
       "name": "Iddy",
       "username": "vkaeozj",
       "chatId": 5432770264
+    },
+    {
+      "id": 1634051838,
+      "name": "¶",
+      "username": "dlvtrr",
+      "chatId": -1003596848958
     }
   ],
   "groupUsers": {
@@ -1300,7 +1306,8 @@
       8894938492,
       1958904216,
       8556905231,
-      8818681165
+      8818681165,
+      1634051838
     ],
     "-1003320005121": [
       6821406318
@@ -11533,7 +11540,7 @@
       {
         "id": "lg-my6zgwv0-6e7dd7",
         "targetUsername": "dlvtrr",
-        "targetUserId": null,
+        "targetUserId": 1634051838,
         "targetName": "-",
         "chatId": -1003596848958,
         "inviteLink": "https://t.me/+z5a55M9PWZ5mYzY1",
@@ -11545,7 +11552,9 @@
           "role": "owner"
         },
         "createdAt": "2026-12-28T07:56:22.599Z",
-        "consumed": false
+        "consumed": true,
+        "consumedAt": "2026-12-28T07:57:15.774Z",
+        "joinedByName": "¶"
       }
     ],
     "history": [
