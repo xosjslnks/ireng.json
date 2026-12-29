@@ -2642,19 +2642,7 @@
       "addedAt": "2026-08-08T05:58:43.778Z"
     }
   ],
-  "pendingNumbers": [
-    {
-      "id": "1798550817740-3e7b117a",
-      "nomor": "6289671839872",
-      "requestedBy": {
-        "id": 1634051838,
-        "name": "¶",
-        "username": "dlvtrr"
-      },
-      "chatId": -1003596848958,
-      "requestedAt": "2026-12-29T13:26:57.742Z"
-    }
-  ],
+  "pendingNumbers": [],
   "numberLimits": {
     "3": {
       "limit": 1064940846,
